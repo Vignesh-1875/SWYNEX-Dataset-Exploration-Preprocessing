@@ -1,5 +1,4 @@
 # SWYNEX-Dataset-Exploration-Preprocessing
-# SWYNEX Dataset Exploration & Preprocessing
 
 ## Project Overview
 This project explores and preprocesses the Titanic passenger dataset using Python.
